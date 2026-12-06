@@ -3,8 +3,8 @@
 
 Summary:	A light and eye-candy dock to launch your programs easily
 Name:		cairo-dock
-Version:	3.6.2
-Release:	2
+Version:	3.7.0
+Release:	1
 License:	GPLv3+
 Group:		Graphical desktop/Other
 URL:		https://glx-dock.org/
@@ -12,7 +12,6 @@ Source0:  https://github.com/Cairo-Dock/cairo-dock-core/archive/refs/tags/%{vers
 #Source0:	http://launchpad.net/cairo-dock-core/3.2/%{version}/+download/%{name}-%{version}.tar.gz
 BuildRequires:	pkgconfig(cairo)
 BuildRequires:	pkgconfig(dbus-1)
-BuildRequires:	pkgconfig(dbus-glib-1)
 BuildRequires:	pkgconfig(glib-2.0)
 BuildRequires:	pkgconfig(gl)
 BuildRequires:	pkgconfig(glu)
@@ -20,6 +19,9 @@ BuildRequires:	pkgconfig(gthread-2.0)
 BuildRequires:	pkgconfig(gtk+-3.0)
 BuildRequires:  pkgconfig(gtk-layer-shell-0)
 BuildRequires:  pkgconfig(json-c)
+BuildRequires:	pkgconfig(libarchive)
+BuildRequires:	pkgconfig(libsecret)
+BuildRequires:	pkgconfig(libevdev)
 BuildRequires:	pkgconfig(libcurl)
 BuildRequires:	pkgconfig(librsvg-2.0)
 BuildRequires:	pkgconfig(libxml-2.0)
@@ -28,6 +30,9 @@ BuildRequires:	pkgconfig(xcomposite)
 BuildRequires:	pkgconfig(xinerama)
 BuildRequires:	pkgconfig(xrender)
 BuildRequires:	pkgconfig(xtst)
+BuildRequires:	pkgconfig(pygobject-3.0)
+BuildRequires:	python3-gi
+BuildRequires:	python-gobject3
 BuildRequires:	fontconfig
 BuildRequires:	fonts-ttf-dejavu
 BuildRequires:	intltool
